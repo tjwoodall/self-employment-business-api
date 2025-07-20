@@ -43,7 +43,7 @@ security:
 requestBody:
   required: true
   content:
-    applicaton/json:
+    application/json:
       schema:
         $ref: './schemas/createAmendCumulativePeriodSummary/request.json'
       examples:
