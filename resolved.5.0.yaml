@@ -908,6 +908,7 @@ paths:
               Consolidated request for TY 2022-23 and before:
                 value:
                   $ref: ./examples/createPeriodSummary/def1/consolidated_request.json
+        required: true
       responses:
         "200":
           description: Success
